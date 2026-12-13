@@ -1,0 +1,549 @@
+{
+ "bgm_track": "public/dollhouse/bgm.wav",
+ "bgm_volume_db": -15,
+ "ambience_track": "public/dollhouse/amb.wav",
+ "ambience_volume_db": -36,
+ "ducking_ratio": 4.0,
+ "twist_drops": [
+  {
+   "start_sec": 26.38,
+   "end_sec": 26.76,
+   "mute_db": -40,
+   "reason": "silence before Then one night"
+  },
+  {
+   "start_sec": 47.12,
+   "end_sec": 47.4,
+   "mute_db": -40,
+   "reason": "drop before a brighter target"
+  },
+  {
+   "start_sec": 55.55,
+   "end_sec": 55.79,
+   "mute_db": -40,
+   "reason": "beat before the engineer's last line"
+  }
+ ],
+ "sfx_cues": [
+  {
+   "time_sec": 0.3,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": -0.3,
+   "reason": "hook: city establishing push"
+  },
+  {
+   "time_sec": 1.56,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -8,
+   "pan": 0.2,
+   "reason": "wood"
+  },
+  {
+   "time_sec": 1.95,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -10,
+   "pan": 0.3,
+   "reason": "camera dolly on canvas"
+  },
+  {
+   "time_sec": 3.05,
+   "file": "public/sfx/riser.wav",
+   "synth": "riser",
+   "gain_db": -10,
+   "pan": 0,
+   "reason": "build-up to the lights"
+  },
+  {
+   "time_sec": 3.59,
+   "file": "public/sfx/shimmer.wav",
+   "synth": "shimmer",
+   "gain_db": -6,
+   "pan": 0,
+   "reason": "lit it up: city ignites"
+  },
+  {
+   "time_sec": 4.39,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -6,
+   "pan": 0,
+   "reason": "like a target"
+  },
+  {
+   "time_sec": 5.45,
+   "file": "public/sfx/whoosh_whip.wav",
+   "synth": "whoosh_whip",
+   "gain_db": -9,
+   "pan": 0.2,
+   "reason": "cut to the war room"
+  },
+  {
+   "time_sec": 6.09,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -8,
+   "pan": -0.4,
+   "reason": "general laughs"
+  },
+  {
+   "time_sec": 6.89,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -8,
+   "pan": 0.4,
+   "reason": "second general laughs"
+  },
+  {
+   "time_sec": 7.8,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -9,
+   "pan": 0.3,
+   "reason": "pointing at the map"
+  },
+  {
+   "time_sec": 9.49,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -6,
+   "pan": -0.2,
+   "reason": "dollhouse model insert"
+  },
+  {
+   "time_sec": 9.78,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "engineer deadpan"
+  },
+  {
+   "time_sec": 10.0,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": -0.2,
+   "reason": "cut to the field"
+  },
+  {
+   "time_sec": 11.3,
+   "file": "public/sfx/tick.wav",
+   "synth": "tick",
+   "gain_db": -9,
+   "pan": -0.3,
+   "reason": "soldiers arrive"
+  },
+  {
+   "time_sec": 12.19,
+   "file": "public/sfx/bell_ding.wav",
+   "synth": "bell_ding",
+   "gain_db": -7,
+   "pan": 0.2,
+   "reason": "DOLLHOUSE MAN sign pops"
+  },
+  {
+   "time_sec": 13.32,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "cut to real Paris"
+  },
+  {
+   "time_sec": 14.04,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -10,
+   "pan": 0.3,
+   "reason": "bombers"
+  },
+  {
+   "time_sec": 15.22,
+   "file": "public/sfx/tick.wav",
+   "synth": "tick",
+   "gain_db": -10,
+   "pan": 0,
+   "reason": "every night"
+  },
+  {
+   "time_sec": 16.63,
+   "file": "public/sfx/shimmer.wav",
+   "synth": "shimmer",
+   "gain_db": -9,
+   "pan": -0.2,
+   "reason": "glowing factories"
+  },
+  {
+   "time_sec": 18.48,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "build begins"
+  },
+  {
+   "time_sec": 20.1,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -9,
+   "pan": -0.4,
+   "reason": "facade tilts up"
+  },
+  {
+   "time_sec": 20.32,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "facade tilts up"
+  },
+  {
+   "time_sec": 20.54,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -9,
+   "pan": 0.4,
+   "reason": "facade tilts up"
+  },
+  {
+   "time_sec": 21.28,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -7,
+   "pan": -0.5,
+   "reason": "factory rises"
+  },
+  {
+   "time_sec": 22.8,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": -0.4,
+   "reason": "train rolls in"
+  },
+  {
+   "time_sec": 23.4,
+   "file": "public/sfx/bell_ding.wav",
+   "synth": "bell_ding",
+   "gain_db": -8,
+   "pan": 0.3,
+   "reason": "train bell"
+  },
+  {
+   "time_sec": 24.61,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -10,
+   "pan": 0,
+   "reason": "pull back to the whole wooden Paris"
+  },
+  {
+   "time_sec": 26.0,
+   "file": "public/sfx/riser.wav",
+   "synth": "riser",
+   "gain_db": -8,
+   "pan": 0,
+   "reason": "tension into the turn"
+  },
+  {
+   "time_sec": 26.76,
+   "file": "public/sfx/bass_drop.wav",
+   "synth": "bass_drop",
+   "gain_db": -5,
+   "pan": 0,
+   "reason": "Then one night"
+  },
+  {
+   "time_sec": 28.79,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -6,
+   "pan": 0,
+   "reason": "pitch black"
+  },
+  {
+   "time_sec": 29.0,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -8,
+   "pan": -0.2,
+   "reason": "city lights die"
+  },
+  {
+   "time_sec": 29.87,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -4,
+   "pan": 0.3,
+   "reason": "switch flipped"
+  },
+  {
+   "time_sec": 29.92,
+   "file": "public/sfx/bass_drop.wav",
+   "synth": "bass_drop",
+   "gain_db": -4,
+   "pan": 0,
+   "reason": "impact"
+  },
+  {
+   "time_sec": 30.05,
+   "file": "public/sfx/shimmer.wav",
+   "synth": "shimmer",
+   "gain_db": -6,
+   "pan": 0,
+   "reason": "fake Paris ignites"
+  },
+  {
+   "time_sec": 31.41,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "high above"
+  },
+  {
+   "time_sec": 32.77,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -8,
+   "pan": -0.2,
+   "reason": "spotted"
+  },
+  {
+   "time_sec": 34.03,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -7,
+   "pan": 0.2,
+   "reason": "cheered"
+  },
+  {
+   "time_sec": 34.8,
+   "file": "public/sfx/whoosh_whip.wav",
+   "synth": "whoosh_whip",
+   "gain_db": -8,
+   "pan": 0.3,
+   "reason": "bombs away"
+  },
+  {
+   "time_sec": 35.0,
+   "file": "public/sfx/riser.wav",
+   "synth": "riser",
+   "gain_db": -12,
+   "pan": 0,
+   "reason": "whistle of falling bombs"
+  },
+  {
+   "time_sec": 36.0,
+   "file": "public/sfx/bass_drop.wav",
+   "synth": "bass_drop",
+   "gain_db": -4,
+   "pan": -0.3,
+   "reason": "bomb impact"
+  },
+  {
+   "time_sec": 36.28,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -4,
+   "pan": 0.2,
+   "reason": "bomb impact"
+  },
+  {
+   "time_sec": 36.56,
+   "file": "public/sfx/bass_drop.wav",
+   "synth": "bass_drop",
+   "gain_db": -4,
+   "pan": -0.1,
+   "reason": "bomb impact"
+  },
+  {
+   "time_sec": 36.84,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -4,
+   "pan": 0.3,
+   "reason": "bomb impact"
+  },
+  {
+   "time_sec": 37.12,
+   "file": "public/sfx/bass_drop.wav",
+   "synth": "bass_drop",
+   "gain_db": -4,
+   "pan": 0,
+   "reason": "bomb impact"
+  },
+  {
+   "time_sec": 37.62,
+   "file": "public/sfx/shimmer.wav",
+   "synth": "shimmer",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "splinters rain"
+  },
+  {
+   "time_sec": 38.45,
+   "file": "public/sfx/whoosh_whip.wav",
+   "synth": "whoosh_whip",
+   "gain_db": -8,
+   "pan": 0.2,
+   "reason": "flew home"
+  },
+  {
+   "time_sec": 39.4,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "celebrating"
+  },
+  {
+   "time_sec": 40.32,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "house"
+  },
+  {
+   "time_sec": 40.83,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -4,
+   "pan": -0.2,
+   "reason": "lights off inside"
+  },
+  {
+   "time_sec": 42.3,
+   "file": "public/sfx/tick.wav",
+   "synth": "tick",
+   "gain_db": -9,
+   "pan": 0.3,
+   "reason": "porch"
+  },
+  {
+   "time_sec": 43.02,
+   "file": "public/sfx/bell_ding.wav",
+   "synth": "bell_ding",
+   "gain_db": -9,
+   "pan": -0.2,
+   "reason": "porch bulb glows"
+  },
+  {
+   "time_sec": 43.68,
+   "file": "public/sfx/tick.wav",
+   "synth": "tick",
+   "gain_db": -10,
+   "pan": 0.2,
+   "reason": "moths"
+  },
+  {
+   "time_sec": 44.11,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -14,
+   "pan": 0.3,
+   "reason": "moths flutter"
+  },
+  {
+   "time_sec": 45.59,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "you dont fight"
+  },
+  {
+   "time_sec": 46.3,
+   "file": "public/sfx/heartbeat.wav",
+   "synth": "heartbeat",
+   "gain_db": -10,
+   "pan": 0,
+   "reason": "the swarm"
+  },
+  {
+   "time_sec": 47.0,
+   "file": "public/sfx/riser.wav",
+   "synth": "riser",
+   "gain_db": -8,
+   "pan": 0,
+   "reason": "into the punch"
+  },
+  {
+   "time_sec": 47.4,
+   "file": "public/sfx/bass_drop.wav",
+   "synth": "bass_drop",
+   "gain_db": -5,
+   "pan": 0,
+   "reason": "a brighter target"
+  },
+  {
+   "time_sec": 48.99,
+   "file": "public/sfx/whoosh_soft.wav",
+   "synth": "whoosh_soft",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "next morning"
+  },
+  {
+   "time_sec": 50.46,
+   "file": "public/sfx/shimmer.wav",
+   "synth": "shimmer",
+   "gain_db": -12,
+   "pan": 0,
+   "reason": "Paris is fine"
+  },
+  {
+   "time_sec": 51.77,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -10,
+   "pan": 0,
+   "reason": "not a scratch"
+  },
+  {
+   "time_sec": 53.16,
+   "file": "public/sfx/bass_thud.wav",
+   "synth": "bass_thud",
+   "gain_db": -8,
+   "pan": 0,
+   "reason": "general stares"
+  },
+  {
+   "time_sec": 54.76,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -6,
+   "pan": 0,
+   "reason": "shock"
+  },
+  {
+   "time_sec": 55.79,
+   "file": "public/sfx/click.wav",
+   "synth": "click",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "engineer"
+  },
+  {
+   "time_sec": 56.48,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -9,
+   "pan": 0,
+   "reason": "smiled"
+  },
+  {
+   "time_sec": 58.02,
+   "file": "public/sfx/pop.wav",
+   "synth": "pop",
+   "gain_db": -5,
+   "pan": 0,
+   "reason": "dollhouse"
+  }
+ ]
+}

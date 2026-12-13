@@ -1,0 +1,6 @@
+node_modules
+out
+.DS_Store
+public/sfx
+public/dollhouse/bgm.wav
+public/dollhouse/amb.wav

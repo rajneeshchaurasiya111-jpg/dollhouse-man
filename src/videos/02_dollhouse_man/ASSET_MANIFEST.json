@@ -1,0 +1,16 @@
+{
+  "video": "02_dollhouse_man",
+  "story": "Fernand Jacopozzi-style decoy engineer builds a fake wooden Paris near the real city; enemy bombers hit the lit decoy; real Paris untouched.",
+  "characters": {
+    "engineer":  {"head": "round_ball 1:1.35", "headgear": "bordeaux beret #8A2F3C with stalk", "outfit": "teal vest #2F7D78 + orange tie #E07B2A + slate trousers", "accessory": "round glasses", "posture": "light forward lean, scale 1.0, jaunty tilt -0.14"},
+    "general":   {"head": "square-jaw ball 1:1.6 authority", "headgear": "red kepi #B2262C with gold band", "outfit": "horizon-blue tunic #7088B0 + red trousers", "accessory": "grey moustache", "posture": "upright 0 deg, scale 1.12, wide 1.1"},
+    "general2":  {"head": "wide pear 1:1.35 (headK 1.06)", "headgear": "bare slicked white hair", "outfit": "khaki coat #8A6A3A + gold buttons", "accessory": "white moustache", "posture": "portly wide 1.28, slight lean +0.03, scale 1.04"},
+    "pilot":     {"head": "tall oval", "headgear": "brown leather flying helmet + goggles up", "outfit": "olive flying jacket #4D5A3A", "accessory": "goggles", "posture": "slim, scale 0.98"},
+    "pilot2":    {"head": "squarish ball", "headgear": "violet-grey field cap #5A4A6A", "outfit": "grey-violet tunic #5A4A6A", "accessory": "moustache + round glasses", "posture": "square, tilt -0.1, scale 1.0"},
+    "soldier":   {"head": "small round", "headgear": "olive cap #4A5A3A", "outfit": "rust vest #C46A3A", "accessory": "none (rookie)", "posture": "stocky wide 1.06, scale 0.96"}
+  },
+  "locations": ["open field outside Paris (night + golden morning)", "plywood fake Paris (6 back facades + 2 wings each side)", "painted real Paris skyline (3 depth layers, Eiffel, Sacre-Coeur, Invalides, factories)", "generals' war room (wallpaper, window onto Paris, flags, map table, chandelier)", "biplane cockpit in clouds", "dark suburban house with porch bulb"],
+  "props": ["plywood train (loco + 2 cars)", "plywood factory with chimneys + smoke", "DOLLHOUSE MAN gate sign", "PARIS knife-switch box", "street lamps", "crates", "toy dollhouse (map table + final crate)", "biplanes", "bombs + trails", "explosions + splinter shards", "smoke + fire puffs", "searchlights", "porch bulb + moth swarm", "chandelier + oil lamp", "flags + portraits"],
+  "materials": {"plywood": "draw.ts drawWood planks + grain", "canvas facade": "paint.ts facadeTex weave + scuffs + staples", "grass/dirt": "drawAsphalt speckle variants", "parquet": "drawWood 8 planks", "damask wallpaper": "paint.ts wallpaper", "sky": "paint.ts skyTex night stars / day clouds", "wing canvas": "paint.ts wingTex ribs + roundel"},
+  "palette_night": {"deep": "#14182E", "key_moon": "#4A6580", "practical": "#D98A36"}
+}
